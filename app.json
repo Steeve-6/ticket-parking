@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Ticket Parking",
+    "slug": "ticket-parking",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.s_teev_e06.ticketparking"
+    },
+    "web": {
+      "favicon": "./assets/logo.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "100a2b6b-3593-4454-989b-b44bc01655e4"
+      }
+    },
+    "plugins": [
+      "expo-status-bar",
+      "expo-splash-screen"
+    ]
+  }
+}
